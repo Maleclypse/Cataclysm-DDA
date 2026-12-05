@@ -1805,7 +1805,15 @@ bool Character::covered_with_flag( const flag_id &f, const body_part_set &parts 
 
 bool Character::is_waterproof( const body_part_set &parts ) const
 {
-    return covered_with_flag( flag_WATERPROOF, parts );
+    if( covered_with_flag( flag_WATERPROOF, parts ) ) {
+        return true;
+    }
+
+    if( is_underwater() || is_swimming ) {
+        return false;
+    }
+
+    return covered_with_flag( flag_SPLASHPROOF, parts );
 }
 
 units::volume Character::free_space( const std::function<bool( const item_pocket & )>

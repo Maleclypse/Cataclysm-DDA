@@ -95,7 +95,7 @@
     "warmth": 15,
     "material_thickness": 0.4,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "OUTER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "OUTER" ],
     "//": "Strictly speaking, this probably won't cover your neck or forehead, but for now it covers 100% for the purposes of environmental protection.",
     "armor": [ { "encumbrance_modifiers": [ "NONE" ], "coverage": 100, "covers": [ "head" ] } ]
   },
@@ -117,7 +117,7 @@
     "material_thickness": 0.6,
     "environmental_protection": 5,
     "//": "Strictly speaking, this probably won't cover your neck or forehead, but for now it covers 100% for the purposes of environmental protection.",
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "OUTER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "OUTER" ],
     "armor": [ { "encumbrance_modifiers": [ "NONE" ], "coverage": 100, "covers": [ "head" ] } ]
   },
   {

@@ -165,7 +165,7 @@
     "warmth": 45,
     "material_thickness": 4,
     "valid_mods": [ "steel_padded" ],
-    "flags": [ "VARSIZE", "POCKETS", "WATERPROOF", "STURDY", "OUTER" ]
+    "flags": [ "VARSIZE", "POCKETS", "SPLASHPROOF", "STURDY", "OUTER" ]
   },
   {
     "id": "xl_armor_farmor",
@@ -184,7 +184,7 @@
     "looks_like": "armor_farmor",
     "name": { "str": "fur body armor" },
     "proportional": { "weight": 0.75, "volume": 0.75, "price": 0.5 },
-    "flags": [ "VARSIZE", "POCKETS", "WATERPROOF", "STURDY", "OUTER", "UNDERSIZE", "PREFIX_XS" ]
+    "flags": [ "VARSIZE", "POCKETS", "SPLASHPROOF", "STURDY", "OUTER", "UNDERSIZE", "PREFIX_XS" ]
   },
   {
     "id": "armor_faux_farmor",
@@ -225,7 +225,7 @@
     ],
     "warmth": 40,
     "material_thickness": 4,
-    "flags": [ "VARSIZE", "POCKETS", "WATERPROOF", "STURDY", "OUTER" ]
+    "flags": [ "VARSIZE", "POCKETS", "SPLASHPROOF", "STURDY", "OUTER" ]
   },
   {
     "id": "xl_armor_faux_farmor",
@@ -243,7 +243,7 @@
     "copy-from": "armor_faux_farmor",
     "name": { "str": "faux fur body armor" },
     "proportional": { "weight": 0.75, "volume": 0.75, "price": 0.5 },
-    "flags": [ "VARSIZE", "POCKETS", "WATERPROOF", "STURDY", "OUTER", "UNDERSIZE", "PREFIX_XS" ]
+    "flags": [ "VARSIZE", "POCKETS", "SPLASHPROOF", "STURDY", "OUTER", "UNDERSIZE", "PREFIX_XS" ]
   },
   {
     "id": "armor_larmor",
@@ -2998,7 +2998,7 @@
     "longest_side": "12 cm",
     "material_thickness": 1,
     "environmental_protection": 10,
-    "flags": [ "VARSIZE", "WATERPROOF", "HOOD", "RAINPROOF", "RAD_RESIST", "OUTER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "HOOD", "RAINPROOF", "RAD_RESIST", "OUTER" ],
     "armor": [
       {
         "encumbrance": 25,
@@ -3154,7 +3154,7 @@
     "longest_side": "30 cm",
     "material_thickness": 5,
     "environmental_protection": 20,
-    "flags": [ "VARSIZE", "WATERPROOF", "RAINPROOF", "GAS_PROOF", "STURDY", "OUTER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "RAINPROOF", "GAS_PROOF", "STURDY", "OUTER" ],
     "armor": [
       {
         "encumbrance": 50,
@@ -3941,7 +3941,7 @@
     "material_thickness": 4.3,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "WATERPROOF", "RAINPROOF", "OUTER", "POCKETS", "STURDY", "BLOCK_WHILE_WORN" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "RAINPROOF", "OUTER", "POCKETS", "STURDY", "BLOCK_WHILE_WORN" ],
     "melee_damage": { "bash": 2 }
   },
   {

@@ -16,7 +16,7 @@
     "warmth": 35,
     "material_thickness": 3,
     "environmental_protection": 10,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "SOFT" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "SOFT" ],
     "armor": [
       {
         "material": [
@@ -64,7 +64,7 @@
     "warmth": 70,
     "material_thickness": 3,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "material": [
@@ -113,7 +113,7 @@
     "warmth": 70,
     "material_thickness": 3,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "material": [

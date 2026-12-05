@@ -61,6 +61,6 @@
     "material_thickness": 5,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 2,
-    "flags": [ "POCKETS", "STURDY", "WATERPROOF", "OUTER", "NORMAL" ]
+    "flags": [ "POCKETS", "STURDY", "SPLASHPROOF", "OUTER", "NORMAL" ]
   }
 ]

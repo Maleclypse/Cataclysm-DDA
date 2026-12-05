@@ -17,7 +17,7 @@
     "material": [ "nylon", "kevlar" ],
     "color": "light_gray",
     "warmth": 5,
-    "flags": [ "STURDY", "OUTER", "WATERPROOF", "VARSIZE", "RAINPROOF", "HOOD", "SOFT" ],
+    "flags": [ "STURDY", "OUTER", "SPLASHPROOF", "VARSIZE", "RAINPROOF", "HOOD", "SOFT" ],
     "material_thickness": 3,
     "pocket_data": [
       {
@@ -291,7 +291,7 @@
       "PORTAL_PROOF",
       "STURDY",
       "OUTER",
-      "WATERPROOF",
+      "SPLASHPROOF",
       "VARSIZE",
       "RAINPROOF",
       "HOOD",
@@ -343,7 +343,7 @@
         "flag_restriction": [ "ABLATIVE_HELMET" ]
       }
     ],
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "PADDED", "OUTER", "RAINPROOF", "SOFT", "MUNDANE" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "PADDED", "OUTER", "RAINPROOF", "SOFT", "MUNDANE" ],
     "armor": [ { "covers": [ "head" ], "coverage": 95, "encumbrance_modifiers": [ "NONE" ] } ],
     "techniques": [ "WBLOCK_1" ],
     "tool_ammo": "battery"
@@ -440,7 +440,7 @@
     ],
     "flags": [
       "VARSIZE",
-      "WATERPROOF",
+      "SPLASHPROOF",
       "STURDY",
       "PADDED",
       "OUTER",
@@ -1185,7 +1185,7 @@
     ],
     "warmth": 8,
     "material_thickness": 2,
-    "flags": [ "BELTED", "WATERPROOF" ],
+    "flags": [ "BELTED", "SPLASHPROOF" ],
     "armor": [
       { "encumbrance": [ 10, 30 ], "coverage": 95, "covers": [ "torso" ], "specifically_covers": [ "torso_hanging_back" ] }
     ]
@@ -1256,7 +1256,7 @@
     "flags": [
       "OVERSIZE",
       "STURDY",
-      "WATERPROOF",
+      "SPLASHPROOF",
       "SUN_GLASSES",
       "PADDED",
       "MODULE_HOLDER",
@@ -1382,7 +1382,7 @@
     "flags": [
       "OVERSIZE",
       "STURDY",
-      "WATERPROOF",
+      "SPLASHPROOF",
       "SUN_GLASSES",
       "PADDED",
       "MODULE_HOLDER",
@@ -1540,7 +1540,7 @@
     "looks_like": "mask_filter",
     "color": "dark_gray",
     "warmth": 10,
-    "flags": [ "WATERPROOF", "STURDY", "PADDED", "SLEEP_IGNORE", "PAPR_MASK", "ROBOFAC_LENS_ACCESSORY" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED", "SLEEP_IGNORE", "PAPR_MASK", "ROBOFAC_LENS_ACCESSORY" ],
     "armor": [ { "encumbrance": 5, "coverage": 100, "covers": [ "mouth" ] } ],
     "environmental_protection": 4,
     "environmental_protection_with_filter": 16,

@@ -18,7 +18,7 @@
     "warmth": 15,
     "material_thickness": 5,
     "environmental_protection": 10,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [ { "encumbrance": 35, "coverage": 100, "covers": [ "foot_l", "foot_r" ] } ],
     "melee_damage": { "bash": 1 }
   },
@@ -59,7 +59,7 @@
     "warmth": 15,
     "material_thickness": 5,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "covers": [ "foot_l", "foot_r" ],
@@ -128,7 +128,7 @@
     "warmth": 15,
     "material_thickness": 4,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "encumbrance": 30,
@@ -202,7 +202,7 @@
     "warmth": 15,
     "material_thickness": 3,
     "environmental_protection": 10,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [ { "encumbrance": 30, "coverage": 100, "covers": [ "hand_l", "hand_r" ] } ]
   },
   {
@@ -241,7 +241,7 @@
     "warmth": 15,
     "material_thickness": 5,
     "environmental_protection": 10,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "OUTER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "OUTER" ],
     "armor": [ { "encumbrance": 30, "coverage": 100, "covers": [ "head" ] } ]
   },
   {
@@ -294,7 +294,7 @@
     "material_thickness": 4,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 10,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS", "RAINPROOF", "STURDY", "OBSOLETE" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS", "RAINPROOF", "STURDY", "OBSOLETE" ]
   },
   {
     "id": "xl_fsurvivor_suit",
@@ -343,7 +343,7 @@
     "warmth": 15,
     "material_thickness": 6,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
   },
   {
     "id": "xlhsurvivor_suit",
@@ -502,7 +502,7 @@
     "warmth": 15,
     "material_thickness": 4,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
   },
   {
     "id": "xl_lsurvivor_suit",
@@ -543,7 +543,7 @@
     "material_thickness": 4,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
   },
   {
     "id": "xlsurvivor_suit",
@@ -577,7 +577,7 @@
     "material_thickness": 4,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 3,
-    "flags": [ "OVERSIZE", "PREFIX_XL", "VARSIZE", "WATERPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
+    "flags": [ "OVERSIZE", "PREFIX_XL", "VARSIZE", "SPLASHPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
   },
   {
     "id": "wsurvivor_suit",
@@ -609,7 +609,7 @@
     "material_thickness": 5,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY", "OBSOLETE" ]
   },
   {
     "id": "xl_wsurvivor_suit",

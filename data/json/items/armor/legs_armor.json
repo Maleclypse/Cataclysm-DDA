@@ -234,7 +234,7 @@
     "material_thickness": 2,
     "valid_mods": [ "steel_padded" ],
     "environmental_protection": 6,
-    "flags": [ "VARSIZE", "POCKETS", "STURDY", "WATERPROOF", "OUTER" ],
+    "flags": [ "VARSIZE", "POCKETS", "STURDY", "SPLASHPROOF", "OUTER" ],
     "armor": [ { "encumbrance": [ 24, 30 ], "coverage": 100, "covers": [ "leg_l", "leg_r" ] } ]
   },
   {
@@ -1308,7 +1308,7 @@
     "warmth": 15,
     "material_thickness": 2,
     "environmental_protection": 2,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS" ],
     "armor": [
       {
         "material": [
@@ -1979,7 +1979,7 @@
     ],
     "warmth": 25,
     "material_thickness": 2.0,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ]
   },
   {
     "id": "canvas_pants_padded",
@@ -2034,7 +2034,7 @@
     ],
     "warmth": 25,
     "material_thickness": 2.0,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ]
   },
   {
     "id": "armor_riot_leg",

@@ -616,7 +616,7 @@
     ],
     "warmth": 15,
     "material_thickness": 0.5,
-    "flags": [ "VARSIZE", "POCKETS", "STURDY", "WATERPROOF" ]
+    "flags": [ "VARSIZE", "POCKETS", "STURDY", "SPLASHPROOF" ]
   },
   {
     "id": "technician_coveralls_h",
@@ -725,7 +725,7 @@
     ],
     "warmth": 30,
     "material_thickness": 1.0,
-    "flags": [ "VARSIZE", "POCKETS", "STURDY", "WATERPROOF" ]
+    "flags": [ "VARSIZE", "POCKETS", "STURDY", "SPLASHPROOF" ]
   },
   {
     "id": "union_suit",
@@ -1033,7 +1033,7 @@
       "msg": "You open vents in the legs of the snow bib.",
       "target": "ski_bib_unzipped"
     },
-    "flags": [ "VARSIZE", "POCKETS", "WATERPROOF" ]
+    "flags": [ "VARSIZE", "POCKETS", "SPLASHPROOF" ]
   },
   {
     "id": "ski_bib_unzipped",

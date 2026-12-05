@@ -180,7 +180,7 @@
     "warmth": 20,
     "material_thickness": 9,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "PADDED", "MODULE_HOLDER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "PADDED", "MODULE_HOLDER" ],
     "armor": [
       {
         "encumbrance_modifiers": [ "NONE" ],
@@ -405,7 +405,7 @@
     "warmth": 20,
     "material_thickness": 8,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "PADDED", "MODULE_HOLDER" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "PADDED", "MODULE_HOLDER" ],
     "armor": [
       {
         "encumbrance_modifiers": [ "NONE" ],
@@ -506,7 +506,7 @@
     "warmth": 15,
     "material_thickness": 6,
     "environmental_protection": 6,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "PADDED" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "PADDED" ],
     "armor": [
       {
         "material": [
@@ -590,7 +590,7 @@
     "melee_damage": { "bash": 1 },
     "techniques": [ "WBLOCK_1" ],
     "warmth": 15,
-    "flags": [ "VARSIZE", "STURDY", "PADDED", "WATERPROOF", "NO_REPAIR" ],
+    "flags": [ "VARSIZE", "STURDY", "PADDED", "SPLASHPROOF", "NO_REPAIR" ],
     "armor": [
       {
         "material": [
@@ -816,7 +816,7 @@
     "looks_like": "helmet_chitin",
     "name": { "str": "chitinous scale mail hood" },
     "proportional": { "weight": 0.75, "volume": 0.75, "price": 0.5 },
-    "flags": [ "WATERPROOF", "STURDY", "UNDERSIZE", "PREFIX_XS" ]
+    "flags": [ "SPLASHPROOF", "STURDY", "UNDERSIZE", "PREFIX_XS" ]
   },
   {
     "id": "helmet_conical",
@@ -1263,7 +1263,7 @@
     "warmth": 30,
     "environmental_protection": 1,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "WATERPROOF", "STURDY", "PADDED", "SUN_GLASSES" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED", "SUN_GLASSES" ],
     "melee_damage": { "bash": 1 }
   },
   {
@@ -1334,7 +1334,7 @@
     "warmth": 30,
     "environmental_protection": 1,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "WATERPROOF", "STURDY", "PADDED" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED" ],
     "melee_damage": { "bash": 1 }
   },
   {
@@ -1383,7 +1383,7 @@
       }
     ],
     "use_action": [  ],
-    "flags": [ "WATERPROOF", "STURDY", "PADDED", "MODULE_HOLDER" ]
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED", "MODULE_HOLDER" ]
   },
   {
     "id": "helmet_riding",
@@ -1429,7 +1429,7 @@
       }
     ],
     "warmth": 20,
-    "flags": [ "WATERPROOF", "STURDY", "PADDED", "SUN_GLASSES" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED", "SUN_GLASSES" ],
     "melee_damage": { "bash": 2 }
   },
   {
@@ -3265,7 +3265,7 @@
     "color": "dark_gray",
     "warmth": 15,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "WATERPROOF", "PADDED", "MODULE_HOLDER" ],
+    "flags": [ "SPLASHPROOF", "PADDED", "MODULE_HOLDER" ],
     "armor": [
       {
         "material": [

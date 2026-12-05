@@ -408,6 +408,7 @@ std::vector<std::string> clothing_flags_description( const item &worn_item )
         { flag_POCKETS, translate_marker( "It has pockets." ) },
         { flag_SUN_GLASSES, translate_marker( "It keeps the sun out of your eyes." ) },
         { flag_WATERPROOF, translate_marker( "It is waterproof." ) },
+        { flag_SPLASHPROOF, translate_marker( "It is water resistant." ) },
         { flag_WATER_FRIENDLY, translate_marker( "It is water friendly." ) },
         { flag_FLOTATION, translate_marker( "You will not drown today." ) },
         { flag_OVERSIZE, translate_marker( "It is very bulky." ) },

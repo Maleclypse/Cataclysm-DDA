@@ -542,7 +542,7 @@
     ],
     "warmth": 70,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "WATERPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY" ]
+    "flags": [ "VARSIZE", "SPLASHPROOF", "POCKETS", "HOOD", "RAINPROOF", "STURDY" ]
   },
   {
     "id": "xl_wsurvivor_jumpsuit",

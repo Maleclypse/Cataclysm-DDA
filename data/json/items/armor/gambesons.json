@@ -188,7 +188,7 @@
     "color": "light_gray",
     "warmth": 25,
     "material_thickness": 2.0,
-    "flags": [ "VARSIZE", "STURDY", "SKINTIGHT", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SKINTIGHT", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -244,7 +244,7 @@
     "warmth": 30,
     "material_thickness": 3.5,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -305,7 +305,7 @@
     "warmth": 30,
     "material_thickness": 3.5,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -357,7 +357,7 @@
     "warmth": 30,
     "material_thickness": 3.0,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -409,7 +409,7 @@
     "warmth": 25,
     "material_thickness": 2.0,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "SKINTIGHT", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SKINTIGHT", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -518,7 +518,7 @@
     "warmth": 60,
     "material_thickness": 7.5,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "BLOCK_WHILE_WORN", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "BLOCK_WHILE_WORN", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -593,7 +593,7 @@
     "warmth": 60,
     "material_thickness": 7.5,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -668,7 +668,7 @@
     "warmth": 60,
     "material_thickness": 7.5,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -729,7 +729,7 @@
     "warmth": 55,
     "material_thickness": 6.0,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -782,7 +782,7 @@
     "warmth": 50,
     "material_thickness": 6.0,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -854,7 +854,7 @@
     "warmth": 30,
     "material_thickness": 3.5,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -915,7 +915,7 @@
     "warmth": 30,
     "material_thickness": 3.5,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -967,7 +967,7 @@
     "warmth": 30,
     "material_thickness": 3.0,
     "environmental_protection": 3,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -1128,7 +1128,7 @@
     "warmth": 60,
     "material_thickness": 7.5,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "BLOCK_WHILE_WORN", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "BLOCK_WHILE_WORN", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -1203,7 +1203,7 @@
     "warmth": 60,
     "material_thickness": 7.5,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -1278,7 +1278,7 @@
     "warmth": 60,
     "material_thickness": 7.5,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -1339,7 +1339,7 @@
     "warmth": 55,
     "material_thickness": 6.0,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -1392,7 +1392,7 @@
     "warmth": 50,
     "material_thickness": 6.0,
     "environmental_protection": 4,
-    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [
@@ -2078,7 +2078,7 @@
     "warmth": 40,
     "material_thickness": 10.0,
     "environmental_protection": 5,
-    "flags": [ "VARSIZE", "STURDY", "BLOCK_WHILE_WORN", "NORMAL", "OUTER", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "BLOCK_WHILE_WORN", "NORMAL", "OUTER", "SPLASHPROOF" ],
     "armor": [
       {
         "material": [

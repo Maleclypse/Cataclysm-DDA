@@ -881,7 +881,7 @@
     "looks_like": "iotv_neck_plate",
     "warmth": 10,
     "material_thickness": 4,
-    "flags": [ "WATERPROOF", "STURDY", "OUTER" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "OUTER" ],
     "armor": [
       {
         "material": [

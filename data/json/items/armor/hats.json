@@ -101,7 +101,7 @@
     "color": "dark_gray",
     "warmth": 10,
     "material_thickness": 0.3,
-    "flags": [ "VARSIZE", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF" ],
     "armor": [
       {
         "encumbrance_modifiers": [ "NONE" ],
@@ -647,7 +647,7 @@
     "warmth": 5,
     "environmental_protection": 1,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "WATERPROOF", "PADDED" ],
+    "flags": [ "SPLASHPROOF", "PADDED" ],
     "armor": [
       {
         "material": [ { "type": "plastic", "covered_by_mat": 100, "thickness": 4 } ],
@@ -863,7 +863,7 @@
     "material_thickness": 4,
     "techniques": [ "WBLOCK_1" ],
     "environmental_protection": 1,
-    "flags": [ "WATERPROOF", "PADDED", "SUN_GLASSES" ],
+    "flags": [ "SPLASHPROOF", "PADDED", "SUN_GLASSES" ],
     "armor": [
       {
         "encumbrance_modifiers": [ "NONE" ],
@@ -1543,7 +1543,7 @@
     "warmth": 7,
     "material_thickness": 0.2,
     "environmental_protection": 1,
-    "flags": [ "VARSIZE", "WATERPROOF", "WATER_FRIENDLY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "WATER_FRIENDLY" ],
     "armor": [
       {
         "encumbrance_modifiers": [ "NONE" ],

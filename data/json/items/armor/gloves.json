@@ -230,7 +230,7 @@
     "warmth": 25,
     "material_thickness": 3,
     "environmental_protection": 6,
-    "flags": [ "VARSIZE", "STURDY", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "STURDY", "SPLASHPROOF" ],
     "armor": [ { "encumbrance": 50, "coverage": 100, "covers": [ "hand_l", "hand_r" ] } ]
   },
   {
@@ -354,7 +354,7 @@
     "color": "dark_gray",
     "material_thickness": 0.5,
     "environmental_protection": 4,
-    "flags": [ "WATER_FRIENDLY", "WATERPROOF" ],
+    "flags": [ "WATER_FRIENDLY", "SPLASHPROOF" ],
     "armor": [ { "encumbrance": 15, "coverage": 100, "covers": [ "hand_l", "hand_r" ] } ],
     "melee_damage": { "cut": 1 }
   },
@@ -716,7 +716,7 @@
     "warmth": 25,
     "material_thickness": 0.5,
     "valid_mods": [ "steel_padded" ],
-    "flags": [ "VARSIZE", "WATERPROOF" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF" ],
     "armor": [ { "encumbrance": 10, "coverage": 100, "covers": [ "hand_l", "hand_r", "paw_default_l", "paw_default_r" ] } ]
   },
   {
@@ -995,7 +995,7 @@
     "warmth": 10,
     "material_thickness": 0.35,
     "environmental_protection": 8,
-    "flags": [ "WATERPROOF", "SOFT" ],
+    "flags": [ "SPLASHPROOF", "SOFT" ],
     "armor": [ { "encumbrance": 4, "coverage": 100, "covers": [ "hand_l", "hand_r" ] } ]
   },
   {
@@ -1140,7 +1140,7 @@
     "warmth": 25,
     "material_thickness": 2,
     "environmental_protection": 5,
-    "flags": [ "WATERPROOF", "STURDY", "VARSIZE" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "VARSIZE" ],
     "armor": [ { "encumbrance": 20, "coverage": 100, "covers": [ "hand_l", "hand_r" ] } ]
   },
   {
@@ -1487,7 +1487,7 @@
     "color": "dark_gray",
     "warmth": 20,
     "material_thickness": 0.5,
-    "flags": [ "VARSIZE", "WATERPROOF", "SKINTIGHT" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "SKINTIGHT" ],
     "armor": [
       {
         "encumbrance": 5,

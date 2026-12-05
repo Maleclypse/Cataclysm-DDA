@@ -17,7 +17,7 @@
     "warmth": 30,
     "material_thickness": 3,
     "environmental_protection": 12,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "covers": [ "foot_l", "foot_r" ],
@@ -89,7 +89,7 @@
     "warmth": 30,
     "material_thickness": 3,
     "environmental_protection": 12,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY", "OVERSIZE", "MUTATED_ANATOMY_ONLY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY", "OVERSIZE", "MUTATED_ANATOMY_ONLY" ],
     "armor": [
       {
         "covers": [ "hoof_l", "hoof_r" ],
@@ -142,7 +142,7 @@
     "warmth": 70,
     "material_thickness": 4,
     "environmental_protection": 12,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "covers": [ "foot_l", "foot_r" ],
@@ -217,7 +217,7 @@
     "warmth": 70,
     "material_thickness": 4,
     "environmental_protection": 12,
-    "flags": [ "VARSIZE", "WATERPROOF", "STURDY" ],
+    "flags": [ "VARSIZE", "SPLASHPROOF", "STURDY" ],
     "armor": [
       {
         "covers": [ "foot_l", "foot_r" ],

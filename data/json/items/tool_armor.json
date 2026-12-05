@@ -712,7 +712,7 @@
     "material_thickness": 0.5,
     "environmental_protection": 2,
     "use_action": [ "DIRECTIONAL_HOLOGRAM" ],
-    "flags": [ "OVERSIZE", "HOOD", "WATERPROOF", "BELTED", "SOFT" ],
+    "flags": [ "OVERSIZE", "HOOD", "SPLASHPROOF", "BELTED", "SOFT" ],
     "armor": [
       { "encumbrance": 10, "coverage": 70, "covers": [ "torso", "arm_l", "arm_r" ] },
       {
@@ -2500,7 +2500,7 @@
     ],
     "environmental_protection": 4,
     "environmental_protection_with_filter": 16,
-    "flags": [ "WATERPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK" ],
+    "flags": [ "SPLASHPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK" ],
     "pocket_data": [
       {
         "pocket_type": "CONTAINER",
@@ -2868,7 +2868,7 @@
     ],
     "environmental_protection": 4,
     "environmental_protection_with_filter": 16,
-    "flags": [ "WATERPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK", "PSYSHIELD_PARTIAL" ],
+    "flags": [ "SPLASHPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK", "PSYSHIELD_PARTIAL" ],
     "pocket_data": [
       {
         "pocket_type": "CONTAINER",
@@ -2986,7 +2986,7 @@
     "environmental_protection": 4,
     "environmental_protection_with_filter": 16,
     "qualities": [ [ "GLARE", 1 ] ],
-    "flags": [ "WATERPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK", "SUN_GLASSES", "FLASH_PROTECTION" ],
+    "flags": [ "SPLASHPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK", "SUN_GLASSES", "FLASH_PROTECTION" ],
     "pocket_data": [
       {
         "pocket_type": "CONTAINER",
@@ -3052,7 +3052,7 @@
     "name": { "str": "PAPR welding helmet (raised)", "str_pl": "PAPR welding helmets (raised)" },
     "looks_like": "welding_mask_raised",
     "description": "A helmet fit with a welding mask over a transparent full-face mask.  On the back of the helmet is a long tube which attaches to a powered air purifying respirator system.  Once activated it will comfortably protect against chemical, biological, radiological, and nuclear threats.  Like a standard gas mask it must be prepared before use; unlike a standard gas mask, it is relatively cool and comfortable, but will only function when paired with an active PAPR blower unit.  The welding shield is separate from the PAPR mask itself, so can be raised safely without compromising its ability to filter air.  The welding mask it raised.  Activate it to prepare it, or to push the welding mask back down over your face.",
-    "flags": [ "WATERPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK" ],
+    "flags": [ "SPLASHPROOF", "PADDED", "OVERSIZE", "SLEEP_IGNORE", "PAPR_MASK" ],
     "armor": [
       {
         "material": [ { "type": "plastic", "covered_by_mat": 100, "thickness": 7 } ],
@@ -4364,7 +4364,7 @@
     ],
     "environmental_protection": 2,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "WATERPROOF", "STURDY", "PADDED" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED" ],
     "melee_damage": { "bash": 8 }
   },
   {
@@ -4404,7 +4404,7 @@
     ],
     "environmental_protection": 2,
     "techniques": [ "WBLOCK_1" ],
-    "flags": [ "WATERPROOF", "STURDY", "PADDED" ],
+    "flags": [ "SPLASHPROOF", "STURDY", "PADDED" ],
     "melee_damage": { "bash": 6 }
   },
   {
