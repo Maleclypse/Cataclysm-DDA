@@ -1720,9 +1720,10 @@
   },
   {
     "type": "mutation",
-    "id": "PSYCHOPATH",
+    "id": "UNCARING",
     "name": { "str": "Uncaring" },
     "description": "You don't feel any strong feelings for your fellow man.",
+    "//": "This is a gameified trait that in no way is based on any diagnosis that can be given to people.  Any references to the DSM-V will be ignored.",
     "types": [ "HUMAN_EMPATHY" ],
     "points": 2,
     "starting_trait": true,
